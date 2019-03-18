@@ -1,0 +1,3 @@
+Như các bạn đã biết thì các video thường có dung lượng khá lớn, nhất là các video có độ phân giải cao và thời gian dài. Điều này sẽ khiến cho chúng ta không lưu trữ được video với số lượng lớn hoặc sẽ gặp khó khăn khi đăng tải lên internet. Chính vì vậy việc giảm dung lượng video là điều nên làm và cần thiết. Bài viết sau đây của [Kỷ nguyên công nghệ](https://kynguyencongnghe.com) sẽ giới thiệu đến các bạn phần mềm [nén video mp4](https://kynguyencongnghe.com/huong-dan-cach-nen-file-video-mp4) cho pc cực tiện mà nhanh chóng
+
+Xem thêm tại: [https://kynguyencongnghe.com/huong-dan-cach-nen-file-video-mp4](https://kynguyencongnghe.com/huong-dan-cach-nen-file-video-mp4)
